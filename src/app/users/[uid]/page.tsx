@@ -16,6 +16,8 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
+import { CopyButton } from "@/components/copy-button";
+import { FirebaseLink } from "@/components/firebase-link";
 
 export const dynamic = "force-dynamic";
 
@@ -104,14 +106,28 @@ export default async function UserDetailPage({
       {/* Profile Card */}
       <Card>
         <CardHeader>
-          <CardTitle className="flex items-center gap-3">
-            <span>{user.displayName ?? user.email}</span>
-            <Badge variant={getStatusVariant(user.status)}>{user.status}</Badge>
-          </CardTitle>
+          <div className="flex items-center justify-between">
+            <CardTitle className="flex items-center gap-3">
+              <span>{user.displayName ?? user.email}</span>
+              <Badge variant={getStatusVariant(user.status)}>{user.status}</Badge>
+            </CardTitle>
+            <FirebaseLink path={`users/${uid}`} />
+          </div>
         </CardHeader>
         <CardContent>
           <dl className="grid grid-cols-2 gap-x-8 gap-y-4 sm:grid-cols-3 lg:grid-cols-4">
-            <ProfileField label="Email">{user.email}</ProfileField>
+            <ProfileField label="User ID">
+              <span className="inline-flex items-center gap-1">
+                <span className="font-mono text-xs">{user.id}</span>
+                <CopyButton value={user.id} label="user ID" />
+              </span>
+            </ProfileField>
+            <ProfileField label="Email">
+              <span className="inline-flex items-center gap-1">
+                {user.email}
+                <CopyButton value={user.email} label="email" />
+              </span>
+            </ProfileField>
             <ProfileField label="Display Name">
               {user.displayName ?? "\u2014"}
             </ProfileField>

@@ -7,6 +7,8 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { CopyButton } from "@/components/copy-button";
+import { FirebaseLink } from "@/components/firebase-link";
 import { ResultsGrid } from "./results-grid";
 
 export const dynamic = "force-dynamic";
@@ -220,12 +222,15 @@ export default async function SessionDetailPage({
       {/* Session Metadata */}
       <Card>
         <CardHeader>
-          <CardTitle className="flex items-center gap-3">
-            <span>{session.name || "Untitled Session"}</span>
-            <Badge variant={getStatusVariant(session.status)}>
-              {session.status}
-            </Badge>
-          </CardTitle>
+          <div className="flex items-center justify-between">
+            <CardTitle className="flex items-center gap-3">
+              <span>{session.name || "Untitled Session"}</span>
+              <Badge variant={getStatusVariant(session.status)}>
+                {session.status}
+              </Badge>
+            </CardTitle>
+            <FirebaseLink path={`users/${uid}/sessions/${sessionId}`} />
+          </div>
         </CardHeader>
         <CardContent>
           <dl className="grid grid-cols-2 gap-x-8 gap-y-4 sm:grid-cols-3 lg:grid-cols-5">
@@ -242,7 +247,10 @@ export default async function SessionDetailPage({
               {formatDateTime(session.completed_at)}
             </MetaField>
             <MetaField label="Session ID">
-              <span className="font-mono text-xs">{session.id}</span>
+              <span className="inline-flex items-center gap-1">
+                <span className="font-mono text-xs">{session.id}</span>
+                <CopyButton value={session.id} label="session ID" />
+              </span>
             </MetaField>
           </dl>
           {session.status === "error" && session.error_message && (

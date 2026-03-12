@@ -10,6 +10,32 @@ function serializeTimestamp(ts: unknown): string | null {
   return null;
 }
 
+export async function getStats() {
+  const usersSnap = await db.collection("users").get();
+
+  const sessionPromises = usersSnap.docs.map(async (userDoc) => {
+    const sessionsSnap = await userDoc.ref.collection("sessions").get();
+    let userGenerations = 0;
+    for (const sessionDoc of sessionsSnap.docs) {
+      const results = sessionDoc.data().results;
+      if (Array.isArray(results)) {
+        userGenerations += results.length;
+      }
+    }
+    return { sessions: sessionsSnap.size, generations: userGenerations };
+  });
+
+  const results = await Promise.all(sessionPromises);
+  let totalSessions = 0;
+  let totalGenerations = 0;
+  for (const r of results) {
+    totalSessions += r.sessions;
+    totalGenerations += r.generations;
+  }
+
+  return { totalUsers: usersSnap.size, totalSessions, totalGenerations };
+}
+
 export async function getUsers(): Promise<User[]> {
   const snapshot = await db.collection("users").get();
   return snapshot.docs.map((doc) => {

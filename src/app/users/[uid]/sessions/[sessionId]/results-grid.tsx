@@ -2,6 +2,7 @@
 
 import { useState, useCallback, useEffect } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { CopyButton } from "@/components/copy-button";
 import {
   Dialog,
   DialogContent,
@@ -162,6 +163,9 @@ export function ResultsGrid({ results, starredIndex }: ResultsGridProps) {
               {/* Image counter */}
               <div className="mt-3 text-sm text-white/60">
                 {selectedIndex! + 1} of {results.length}
+              </div>
+              <div className="mt-1">
+                <CopyButton value={currentResult.imageUrl} label="image URL" />
               </div>
             </div>
           )}
