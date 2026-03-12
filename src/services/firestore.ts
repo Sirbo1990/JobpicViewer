@@ -43,6 +43,40 @@ export async function getUser(uid: string): Promise<User | null> {
   };
 }
 
+export async function getSession(
+  uid: string,
+  sessionId: string
+): Promise<Session | null> {
+  const doc = await db
+    .collection("users")
+    .doc(uid)
+    .collection("sessions")
+    .doc(sessionId)
+    .get();
+  if (!doc.exists) return null;
+  const data = doc.data()!;
+  return {
+    id: doc.id,
+    name: data.name ?? "",
+    status: data.status ?? "pending",
+    style: data.style ?? "professional",
+    inputs: data.inputs ?? {
+      originalImage: "",
+      outfit: { type: "keep_original" },
+      scene: { type: "preset" },
+    },
+    results: data.results,
+    starredIndex: data.starredIndex ?? -1,
+    prompt: data.prompt,
+    is_deleted: data.is_deleted ?? false,
+    is_shared: data.is_shared ?? false,
+    credits_used: data.credits_used ?? 0,
+    error_message: data.error_message,
+    completed_at: serializeTimestamp(data.completed_at),
+    created_at: serializeTimestamp(data.created_at),
+  };
+}
+
 export async function getUserSessions(uid: string): Promise<Session[]> {
   const snapshot = await db
     .collection("users")
