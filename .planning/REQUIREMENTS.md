@@ -36,9 +36,9 @@
 
 ### Infrastructure
 
-- [ ] **INFRA-01**: Connects to Firebase `essence-prod` via Admin SDK (server-side)
-- [ ] **INFRA-02**: Strictly read-only — zero write operations
-- [ ] **INFRA-03**: Runs on local dev server (Next.js dev mode)
+- [x] **INFRA-01**: Connects to Firebase `essence-prod` via Admin SDK (server-side)
+- [x] **INFRA-02**: Strictly read-only — zero write operations
+- [x] **INFRA-03**: Runs on local dev server (Next.js dev mode)
 
 ## v2 Requirements
 
@@ -67,9 +67,9 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| INFRA-01 | Phase 1 | Pending |
-| INFRA-02 | Phase 1 | Pending |
-| INFRA-03 | Phase 1 | Pending |
+| INFRA-01 | Phase 1 | Complete |
+| INFRA-02 | Phase 1 | Complete |
+| INFRA-03 | Phase 1 | Complete |
 | NAV-01 | Phase 2 | Pending |
 | NAV-02 | Phase 2 | Pending |
 | NAV-03 | Phase 2 | Pending |
@@ -95,4 +95,4 @@
 
 ---
 *Requirements defined: 2026-03-12*
-*Last updated: 2026-03-12 after initial definition*
+*Last updated: 2026-03-12 after Phase 1 completion*
