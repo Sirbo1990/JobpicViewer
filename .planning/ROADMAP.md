@@ -12,7 +12,7 @@ JobpicViewer delivers a read-only developer dashboard for browsing the essence-p
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation and Firebase Connection** - Project scaffolding, secure Firebase Admin SDK connection, CORS setup
+- [x] **Phase 1: Foundation and Firebase Connection** - Project scaffolding, secure Firebase Admin SDK connection, CORS setup
 - [ ] **Phase 2: User Navigation** - User list with search, user detail with profile and session list
 - [ ] **Phase 3: Session Pipeline and Images** - Session detail showing full generation pipeline with image display and lightbox
 - [ ] **Phase 4: Polish and Developer Ergonomics** - Dark mode, stats overview, Firebase Console links, copy-to-clipboard
@@ -31,8 +31,8 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 2 plans
 
 Plans:
-- [ ] 01-01: Next.js project scaffolding with TypeScript, Tailwind, shadcn/ui, and Firebase Admin SDK singleton
-- [ ] 01-02: Firebase service layer (Firestore read services + TypeScript types) and connection verification
+- [x] 01-01: Next.js project scaffolding with TypeScript, Tailwind, shadcn/ui, and Firebase Admin SDK singleton
+- [x] 01-02: Firebase service layer (Firestore read services + TypeScript types) and connection verification
 
 ### Phase 2: User Navigation
 **Goal**: Developer can browse all users, search by name or email, and drill into any user's profile and session list
@@ -87,7 +87,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation and Firebase Connection | 0/2 | Not started | - |
+| 1. Foundation and Firebase Connection | 2/2 | Complete | 2026-03-12 |
 | 2. User Navigation | 0/2 | Not started | - |
 | 3. Session Pipeline and Images | 0/2 | Not started | - |
 | 4. Polish and Developer Ergonomics | 0/1 | Not started | - |
