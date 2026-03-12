@@ -17,6 +17,7 @@ export async function getUsers(): Promise<User[]> {
     return {
       id: doc.id,
       email: data.email ?? "",
+      displayName: data.displayName ?? data.display_name ?? null,
       credits: data.credits ?? 0,
       status: data.status ?? "active",
       onboardingCompleted: data.onboardingCompleted ?? false,
@@ -33,6 +34,7 @@ export async function getUser(uid: string): Promise<User | null> {
   return {
     id: doc.id,
     email: data.email ?? "",
+    displayName: data.displayName ?? data.display_name ?? null,
     credits: data.credits ?? 0,
     status: data.status ?? "active",
     onboardingCompleted: data.onboardingCompleted ?? false,

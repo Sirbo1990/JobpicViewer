@@ -1,6 +1,7 @@
 export interface User {
   id: string;
   email: string;
+  displayName: string | null;
   credits: number;
   status: string; // "active" | "suspended"
   onboardingCompleted: boolean;
