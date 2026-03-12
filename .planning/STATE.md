@@ -5,33 +5,34 @@
 See: .planning/PROJECT.md (updated 2026-03-12)
 
 **Core value:** See any user's complete generation pipeline (source image -> assets -> results + prompts) without clicking through Firebase console.
-**Current focus:** Phase 1 complete, ready for Phase 2 - User Navigation
+**Current focus:** Phase 2 in progress - User Navigation (plan 02-01 complete, executing 02-02)
 
 ## Current Position
 
-Phase: 1 of 4 (Foundation and Firebase Connection)
-Plan: 2 of 2 in current phase (PHASE COMPLETE)
-Status: Phase complete
-Last activity: 2026-03-12 -- Completed 01-02-PLAN.md
+Phase: 2 of 4 (User Navigation)
+Plan: 1 of 2 in current phase
+Status: Plan 02-01 complete, executing 02-02
+Last activity: 2026-03-12 -- Completed 02-01-PLAN.md
 
-Progress: [███░░░░░░░] 28%
+Progress: [█████░░░░░] 43%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 2
-- Average duration: 6.5min
-- Total execution time: 13min
+- Total plans completed: 3
+- Average duration: 5.3min
+- Total execution time: 15min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 01-foundation | 2 | 13min | 6.5min |
+| 02-user-navigation | 1 | 2min | 2min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (5min), 01-02 (8min)
-- Trend: stable
+- Last 5 plans: 01-01 (5min), 01-02 (8min), 02-01 (2min)
+- Trend: improving
 
 *Updated after each plan completion*
 
@@ -50,6 +51,8 @@ Recent decisions affecting current work:
 - [01-02]: All Timestamp fields serialized to ISO strings at service layer boundary
 - [01-02]: Service functions use nullish coalescing defaults for incomplete Firestore documents
 - [01-02]: Test page uses force-dynamic to bypass Next.js caching
+- [02-01]: displayName field uses nullish coalescing fallback (data.displayName ?? data.display_name ?? null)
+- [02-01]: Search filtering done client-side since user count is small
 
 ### Pending Todos
 
@@ -63,5 +66,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-03-12
-Stopped at: Completed 01-02-PLAN.md (Phase 1 complete)
+Stopped at: Completed 02-01-PLAN.md, executing 02-02
 Resume file: None
