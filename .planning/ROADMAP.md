@@ -13,7 +13,7 @@ JobpicViewer delivers a read-only developer dashboard for browsing the essence-p
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation and Firebase Connection** - Project scaffolding, secure Firebase Admin SDK connection, CORS setup
-- [ ] **Phase 2: User Navigation** - User list with search, user detail with profile and session list
+- [x] **Phase 2: User Navigation** - User list with search, user detail with profile and session list
 - [ ] **Phase 3: Session Pipeline and Images** - Session detail showing full generation pipeline with image display and lightbox
 - [ ] **Phase 4: Polish and Developer Ergonomics** - Dark mode, stats overview, Firebase Console links, copy-to-clipboard
 
@@ -47,8 +47,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 02-01: User list page with search/filter and layout shell
-- [ ] 02-02: User detail page with profile data and session list
+- [x] 02-01: User list page with search/filter and layout shell
+- [x] 02-02: User detail page with profile data and session list
 
 ### Phase 3: Session Pipeline and Images
 **Goal**: Developer can inspect the complete generation pipeline for any session -- source photo, selected assets, prompt text, and all result images at full size
@@ -88,6 +88,6 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation and Firebase Connection | 2/2 | Complete | 2026-03-12 |
-| 2. User Navigation | 0/2 | Not started | - |
+| 2. User Navigation | 2/2 | Complete | 2026-03-12 |
 | 3. Session Pipeline and Images | 0/2 | Not started | - |
 | 4. Polish and Developer Ergonomics | 0/1 | Not started | - |

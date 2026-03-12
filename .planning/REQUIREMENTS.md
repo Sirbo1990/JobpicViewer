@@ -7,11 +7,11 @@
 
 ### Navigation
 
-- [ ] **NAV-01**: User can view a list of all registered users
-- [ ] **NAV-02**: User can search users by email or display name
-- [ ] **NAV-03**: User can view a user's detail page showing profile data (email, name, signup date, auth status, credits)
-- [ ] **NAV-04**: User can view a list of sessions for a specific user
-- [ ] **NAV-05**: User can click into a session to see its full detail (images load only on click, not preloaded)
+- [x] **NAV-01**: User can view a list of all registered users
+- [x] **NAV-02**: User can search users by email or display name
+- [x] **NAV-03**: User can view a user's detail page showing profile data (email, name, signup date, auth status, credits)
+- [x] **NAV-04**: User can view a list of sessions for a specific user
+- [x] **NAV-05**: User can click into a session to see its full detail (images load only on click, not preloaded)
 
 ### Session & Pipeline
 
@@ -70,11 +70,11 @@
 | INFRA-01 | Phase 1 | Complete |
 | INFRA-02 | Phase 1 | Complete |
 | INFRA-03 | Phase 1 | Complete |
-| NAV-01 | Phase 2 | Pending |
-| NAV-02 | Phase 2 | Pending |
-| NAV-03 | Phase 2 | Pending |
-| NAV-04 | Phase 2 | Pending |
-| NAV-05 | Phase 2 | Pending |
+| NAV-01 | Phase 2 | Complete |
+| NAV-02 | Phase 2 | Complete |
+| NAV-03 | Phase 2 | Complete |
+| NAV-04 | Phase 2 | Complete |
+| NAV-05 | Phase 2 | Complete |
 | SESS-01 | Phase 3 | Pending |
 | SESS-02 | Phase 3 | Pending |
 | SESS-03 | Phase 3 | Pending |
@@ -95,4 +95,4 @@
 
 ---
 *Requirements defined: 2026-03-12*
-*Last updated: 2026-03-12 after Phase 1 completion*
+*Last updated: 2026-03-12 after Phase 2 completion*
