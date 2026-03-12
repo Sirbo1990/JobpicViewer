@@ -7,6 +7,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { ResultsGrid } from "./results-grid";
 
 export const dynamic = "force-dynamic";
 
@@ -307,36 +308,10 @@ export default async function SessionDetailPage({
             </CardContent>
           </Card>
         ) : (
-          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
-            {session.results!.map((result) => (
-              <div
-                key={result.index}
-                className={`relative aspect-square overflow-hidden rounded-lg border bg-muted ${
-                  result.index === session.starredIndex
-                    ? "ring-2 ring-yellow-400"
-                    : ""
-                }`}
-              >
-                {result.imageUrl ? (
-                  <img
-                    src={result.imageUrl}
-                    alt={`Result ${result.index + 1}`}
-                    className="h-full w-full object-cover"
-                    loading="lazy"
-                  />
-                ) : (
-                  <div className="flex h-full w-full items-center justify-center text-sm text-muted-foreground">
-                    No image
-                  </div>
-                )}
-                {result.index === session.starredIndex && (
-                  <div className="absolute top-1.5 right-1.5 rounded-full bg-yellow-400 px-1.5 py-0.5 text-xs font-bold text-yellow-900">
-                    *
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
+          <ResultsGrid
+            results={session.results!}
+            starredIndex={session.starredIndex}
+          />
         )}
       </div>
     </div>
