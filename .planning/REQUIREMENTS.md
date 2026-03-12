@@ -29,10 +29,10 @@
 
 ### Polish
 
-- [ ] **POL-01**: Dark mode theme
-- [ ] **POL-02**: Stats overview (total users, total sessions, total generations)
-- [ ] **POL-03**: Quick links to open any document/user in Firebase Console
-- [ ] **POL-04**: Copy-to-clipboard for user IDs, emails, and image URLs
+- [x] **POL-01**: Dark mode theme
+- [x] **POL-02**: Stats overview (total users, total sessions, total generations)
+- [x] **POL-03**: Quick links to open any document/user in Firebase Console
+- [x] **POL-04**: Copy-to-clipboard for user IDs, emails, and image URLs
 
 ### Infrastructure
 
@@ -83,10 +83,10 @@
 | IMG-01 | Phase 3 | Complete |
 | IMG-02 | Phase 3 | Complete |
 | IMG-03 | Phase 3 | Complete |
-| POL-01 | Phase 4 | Pending |
-| POL-02 | Phase 4 | Pending |
-| POL-03 | Phase 4 | Pending |
-| POL-04 | Phase 4 | Pending |
+| POL-01 | Phase 4 | Complete |
+| POL-02 | Phase 4 | Complete |
+| POL-03 | Phase 4 | Complete |
+| POL-04 | Phase 4 | Complete |
 
 **Coverage:**
 - v1 requirements: 20 total
@@ -95,4 +95,4 @@
 
 ---
 *Requirements defined: 2026-03-12*
-*Last updated: 2026-03-12 after Phase 3 completion*
+*Last updated: 2026-03-12 after Phase 4 completion*
