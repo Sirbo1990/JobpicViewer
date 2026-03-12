@@ -15,17 +15,17 @@
 
 ### Session & Pipeline
 
-- [ ] **SESS-01**: Session detail shows the source/original uploaded photo
-- [ ] **SESS-02**: Session detail shows the selected outfit and scene presets
-- [ ] **SESS-03**: Session detail shows the prompt text used for generation
-- [ ] **SESS-04**: Session detail shows all generated result images in a grid
-- [ ] **SESS-05**: Session detail shows session status and metadata (date, credits used)
+- [x] **SESS-01**: Session detail shows the source/original uploaded photo
+- [x] **SESS-02**: Session detail shows the selected outfit and scene presets
+- [x] **SESS-03**: Session detail shows the prompt text used for generation
+- [x] **SESS-04**: Session detail shows all generated result images in a grid
+- [x] **SESS-05**: Session detail shows session status and metadata (date, credits used)
 
 ### Images
 
-- [ ] **IMG-01**: Result images displayed in a responsive grid layout
-- [ ] **IMG-02**: Clicking an image opens a lightbox/fullscreen view
-- [ ] **IMG-03**: Images load from Firebase Storage persistent download URLs
+- [x] **IMG-01**: Result images displayed in a responsive grid layout
+- [x] **IMG-02**: Clicking an image opens a lightbox/fullscreen view
+- [x] **IMG-03**: Images load from Firebase Storage persistent download URLs
 
 ### Polish
 
@@ -75,14 +75,14 @@
 | NAV-03 | Phase 2 | Complete |
 | NAV-04 | Phase 2 | Complete |
 | NAV-05 | Phase 2 | Complete |
-| SESS-01 | Phase 3 | Pending |
-| SESS-02 | Phase 3 | Pending |
-| SESS-03 | Phase 3 | Pending |
-| SESS-04 | Phase 3 | Pending |
-| SESS-05 | Phase 3 | Pending |
-| IMG-01 | Phase 3 | Pending |
-| IMG-02 | Phase 3 | Pending |
-| IMG-03 | Phase 3 | Pending |
+| SESS-01 | Phase 3 | Complete |
+| SESS-02 | Phase 3 | Complete |
+| SESS-03 | Phase 3 | Complete |
+| SESS-04 | Phase 3 | Complete |
+| SESS-05 | Phase 3 | Complete |
+| IMG-01 | Phase 3 | Complete |
+| IMG-02 | Phase 3 | Complete |
+| IMG-03 | Phase 3 | Complete |
 | POL-01 | Phase 4 | Pending |
 | POL-02 | Phase 4 | Pending |
 | POL-03 | Phase 4 | Pending |
@@ -95,4 +95,4 @@
 
 ---
 *Requirements defined: 2026-03-12*
-*Last updated: 2026-03-12 after Phase 2 completion*
+*Last updated: 2026-03-12 after Phase 3 completion*

@@ -14,7 +14,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation and Firebase Connection** - Project scaffolding, secure Firebase Admin SDK connection, CORS setup
 - [x] **Phase 2: User Navigation** - User list with search, user detail with profile and session list
-- [ ] **Phase 3: Session Pipeline and Images** - Session detail showing full generation pipeline with image display and lightbox
+- [x] **Phase 3: Session Pipeline and Images** - Session detail showing full generation pipeline with image display and lightbox
 - [ ] **Phase 4: Polish and Developer Ergonomics** - Dark mode, stats overview, Firebase Console links, copy-to-clipboard
 
 ## Phase Details
@@ -63,8 +63,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 03-01: Session detail page with pipeline view (source image, outfit/scene, prompt, metadata)
-- [ ] 03-02: Image grid, Firebase Storage image loading, and lightbox component
+- [x] 03-01: Session detail page with pipeline view (source image, outfit/scene, prompt, metadata)
+- [x] 03-02: Image grid, Firebase Storage image loading, and lightbox component
 
 ### Phase 4: Polish and Developer Ergonomics
 **Goal**: The tool is pleasant to use daily with dark mode, at-a-glance stats, and quick access to Firebase Console and copyable identifiers
@@ -89,5 +89,5 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 |-------|----------------|--------|-----------|
 | 1. Foundation and Firebase Connection | 2/2 | Complete | 2026-03-12 |
 | 2. User Navigation | 2/2 | Complete | 2026-03-12 |
-| 3. Session Pipeline and Images | 0/2 | Not started | - |
+| 3. Session Pipeline and Images | 2/2 | Complete | 2026-03-12 |
 | 4. Polish and Developer Ergonomics | 0/1 | Not started | - |
