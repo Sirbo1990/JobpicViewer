@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-03-12)
 
 **Core value:** See any user's complete generation pipeline (source image -> assets -> results + prompts) without clicking through Firebase console.
-**Current focus:** Phase 3 complete. Phase 4 - Polish and Developer Ergonomics remaining.
+**Current focus:** Phase 4 in progress. Plan 01 (dark mode, stats, ergonomics) complete.
 
 ## Current Position
 
-Phase: 3 of 4 (Session Pipeline and Images)
-Plan: 2 of 2 in current phase
+Phase: 4 of 4 (Polish and Developer Ergonomics)
+Plan: 1 of 1 in current phase
 Status: Phase complete
-Last activity: 2026-03-12 -- Completed 03-02-PLAN.md
+Last activity: 2026-03-12 -- Completed 04-01-PLAN.md
 
-Progress: [████████░░] 86%
+Progress: [██████████] 100%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 6
-- Average duration: 3.2min
-- Total execution time: 19min
+- Total plans completed: 7
+- Average duration: 3.1min
+- Total execution time: 21.5min
 
 **By Phase:**
 
@@ -30,10 +30,11 @@ Progress: [████████░░] 86%
 | 01-foundation | 2 | 13min | 6.5min |
 | 02-user-navigation | 2 | 4min | 2min |
 | 03-session-pipeline-and-images | 2 | 2min | 1min |
+| 04-polish-and-developer-ergonomics | 1 | 2.5min | 2.5min |
 
 **Recent Trend:**
-- Last 5 plans: 02-01 (2min), 02-02 (2min), 03-01 (1min), 03-02 (1min)
-- Trend: improving
+- Last 5 plans: 02-02 (2min), 03-01 (1min), 03-02 (1min), 04-01 (2.5min)
+- Trend: stable
 
 *Updated after each plan completion*
 
@@ -63,6 +64,7 @@ Recent decisions affecting current work:
 - [03-02]: Lightbox kept inline in ResultsGrid (tightly coupled state, no separate component)
 - [03-02]: Keyboard navigation via window event listener for arrow keys
 - [03-02]: Image error handling with fallback text for broken images
+- [04-01]: Used base-ui DropdownMenu API (no asChild) since shadcn v4 uses @base-ui/react primitives
 
 ### Pending Todos
 
@@ -76,5 +78,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-03-12
-Stopped at: Completed 03-02-PLAN.md (Image Lightbox) -- Phase 3 complete
+Stopped at: Completed 04-01-PLAN.md (Polish and Developer Ergonomics) -- Phase 4 complete, project 100%
 Resume file: None
