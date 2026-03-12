@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-03-12)
 
 **Core value:** See any user's complete generation pipeline (source image -> assets -> results + prompts) without clicking through Firebase console.
-**Current focus:** Phase 3 - Session Pipeline and Images (Plan 01 complete, Plan 02 remaining)
+**Current focus:** Phase 3 complete. Phase 4 - Polish and Developer Ergonomics remaining.
 
 ## Current Position
 
 Phase: 3 of 4 (Session Pipeline and Images)
-Plan: 1 of 2 in current phase
-Status: In progress
-Last activity: 2026-03-12 -- Completed 03-01-PLAN.md
+Plan: 2 of 2 in current phase
+Status: Phase complete
+Last activity: 2026-03-12 -- Completed 03-02-PLAN.md
 
-Progress: [███████░░░] 71%
+Progress: [████████░░] 86%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 5
-- Average duration: 3.8min
-- Total execution time: 18min
+- Total plans completed: 6
+- Average duration: 3.2min
+- Total execution time: 19min
 
 **By Phase:**
 
@@ -29,10 +29,10 @@ Progress: [███████░░░] 71%
 |-------|-------|-------|----------|
 | 01-foundation | 2 | 13min | 6.5min |
 | 02-user-navigation | 2 | 4min | 2min |
-| 03-session-pipeline-and-images | 1 | 1min | 1min |
+| 03-session-pipeline-and-images | 2 | 2min | 1min |
 
 **Recent Trend:**
-- Last 5 plans: 01-02 (8min), 02-01 (2min), 02-02 (2min), 03-01 (1min)
+- Last 5 plans: 02-01 (2min), 02-02 (2min), 03-01 (1min), 03-02 (1min)
 - Trend: improving
 
 *Updated after each plan completion*
@@ -60,6 +60,9 @@ Recent decisions affecting current work:
 - [03-01]: Plain <img> tags instead of next/image to avoid Next.js 16 storage.googleapis.com bugs
 - [03-01]: Server component only for session detail -- lightbox deferred to Plan 02
 - [03-01]: Starred result highlighted with yellow ring + star badge
+- [03-02]: Lightbox kept inline in ResultsGrid (tightly coupled state, no separate component)
+- [03-02]: Keyboard navigation via window event listener for arrow keys
+- [03-02]: Image error handling with fallback text for broken images
 
 ### Pending Todos
 
@@ -73,5 +76,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-03-12
-Stopped at: Completed 03-01-PLAN.md (Session Pipeline View)
+Stopped at: Completed 03-02-PLAN.md (Image Lightbox) -- Phase 3 complete
 Resume file: None
