@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-03-12)
 
 **Core value:** See any user's complete generation pipeline (source image -> assets -> results + prompts) without clicking through Firebase console.
-**Current focus:** Phase 2 complete, ready for Phase 3 - Session Pipeline and Images
+**Current focus:** Phase 3 - Session Pipeline and Images (Plan 01 complete, Plan 02 remaining)
 
 ## Current Position
 
-Phase: 2 of 4 (User Navigation)
-Plan: 2 of 2 in current phase (PHASE COMPLETE)
-Status: Phase complete
-Last activity: 2026-03-12 -- Completed 02-02-PLAN.md
+Phase: 3 of 4 (Session Pipeline and Images)
+Plan: 1 of 2 in current phase
+Status: In progress
+Last activity: 2026-03-12 -- Completed 03-01-PLAN.md
 
-Progress: [██████░░░░] 57%
+Progress: [███████░░░] 71%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 4
-- Average duration: 4.8min
-- Total execution time: 17min
+- Total plans completed: 5
+- Average duration: 3.8min
+- Total execution time: 18min
 
 **By Phase:**
 
@@ -29,9 +29,10 @@ Progress: [██████░░░░] 57%
 |-------|-------|-------|----------|
 | 01-foundation | 2 | 13min | 6.5min |
 | 02-user-navigation | 2 | 4min | 2min |
+| 03-session-pipeline-and-images | 1 | 1min | 1min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (5min), 01-02 (8min), 02-01 (2min), 02-02 (2min)
+- Last 5 plans: 01-02 (8min), 02-01 (2min), 02-02 (2min), 03-01 (1min)
 - Trend: improving
 
 *Updated after each plan completion*
@@ -56,6 +57,9 @@ Recent decisions affecting current work:
 - [02-02]: Deleted sessions filtered out from display (is_deleted check)
 - [02-02]: Session detail is a placeholder for Phase 3 replacement
 - [02-02]: All dynamic routes use await params for Next.js 16
+- [03-01]: Plain <img> tags instead of next/image to avoid Next.js 16 storage.googleapis.com bugs
+- [03-01]: Server component only for session detail -- lightbox deferred to Plan 02
+- [03-01]: Starred result highlighted with yellow ring + star badge
 
 ### Pending Todos
 
@@ -63,11 +67,11 @@ None yet.
 
 ### Blockers/Concerns
 
-- CORS must be configured on Storage bucket (`essence-prod.firebasestorage.app`) before any image loading works (Phase 3 blocker)
+- CORS is NOT needed for <img> tag display (research confirmed). Only needed for fetch/XHR/canvas operations.
 - Service account key file confirmed at `/Users/sun/Documents/04_APPs/01_MySmile_Files/essence-prod-firebase-adminsdk-fbsvc-c2006e1bd7.json`
 
 ## Session Continuity
 
 Last session: 2026-03-12
-Stopped at: Completed Phase 2 (User Navigation)
+Stopped at: Completed 03-01-PLAN.md (Session Pipeline View)
 Resume file: None
